@@ -1,0 +1,29 @@
+#Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+#Environment variables
+.env
+.env.local
+
+#logs
+*.log
+logs/
+
+#Database
+*.sqlite
+*.db
+
+#Docker
+.docker/
+
+#OS files
+.DS_Store
+Thumbs.db
+
+#IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
